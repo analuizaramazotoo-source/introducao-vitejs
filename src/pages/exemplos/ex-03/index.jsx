@@ -18,5 +18,6 @@ export default function Exemplo03() {
                 onClick={() => somarUm()}
             >+1</label>
         </div>
-    );
+    )
 }
+

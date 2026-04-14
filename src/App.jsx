@@ -1,26 +1,29 @@
-import { Link } from "react-router";
 
-  import styles from './index.module.css';
+import { Routes, Route } from 'react-router-dom'
 
-  function Home() {
+import Home from './pages/home'
 
-    return (
-      <div className={styles.container}>
-          <h1>Aula de React com Vite JS</h1>
-          <div className={styles.containerCards}>   
-            <h2>Exemplos</h2>       
-            <Link to="/exemplo/1">Exemplo 1 - Componente básico</Link>
-            <Link to="/exemplo/2">Exemplo 2 - Uso de module CSS</Link>  
-            <Link to="/exemplo/3">Exemplo 3 - </Link>        
-          </div>
-          
-          <div className={styles.containerCards}>    
-            <h2>Atividades</h2>   
-            <Link to="/atividade/1">Atividade 1</Link>   
-            <Link to="/atividade/2">Atividade 2</Link>
-          </div>
-      </div>
-    )
-  }
+import Atividade01 from './pages/Atividades/atv-1';
+import Atividade02 from './pages/Atividades/atv-2';
 
-  export default Home;
+import Exemplo01 from './pages/exemplos/ex-01';
+import Exemplo02 from './pages/exemplos/ex-02';
+import Exemplo03 from './pages/exemplos/ex-03';
+
+
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/exemplo/1" element={<Exemplo01 />} />
+      <Route path="/exemplo/2" element={<Exemplo02 />} />
+      <Route path="/exemplo/3" element={<Exemplo03/>} />
+      
+      <Route path="/atividade/1" element={<Atividade01/>} />
+      <Route path="/atividade/2" element={<Atividade02/>} />
+     
+    </Routes>
+  )
+}
+
+export default App;
