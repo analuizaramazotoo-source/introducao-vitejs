@@ -5,6 +5,7 @@ import Home from './pages/home'
 
 import Atividade01 from './pages/Atividades/atv-1';
 import Atividade02 from './pages/Atividades/atv-2';
+import Atividade03 from './pages/Atividades/atv-3';
 
 import Exemplo01 from './pages/exemplos/ex-01';
 import Exemplo02 from './pages/exemplos/ex-02';
@@ -21,6 +22,8 @@ function App() {
       
       <Route path="/atividade/1" element={<Atividade01/>} />
       <Route path="/atividade/2" element={<Atividade02/>} />
+      <Route path="/atividade/3" element={<Atividade03/>} />
+    
      
     </Routes>
   )

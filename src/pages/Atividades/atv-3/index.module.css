@@ -1,0 +1,44 @@
+.container {
+  padding: 20px;
+  border-radius: 6px;
+  width: fit-content;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 10px;
+}
+
+.button {
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.button:hover {
+  opacity: 0.85;
+}
+
+.cadastrar {
+  background-color: #28a745;
+}
+
+.editar {
+  background-color: #17a2b8;
+}
+
+.listar {
+  background-color: #fd7e14;
+}
+
+.excluir {
+  background-color: #dc3545;
+}
+
+.cancelar {
+  background-color: #6c757d;
+}
