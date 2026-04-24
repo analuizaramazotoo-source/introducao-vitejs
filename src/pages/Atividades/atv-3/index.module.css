@@ -1,44 +1,48 @@
 .container {
+  background-color: #ffffff;
   padding: 20px;
+  width: 600px;
+  margin: 40px auto;
   border-radius: 6px;
-  width: fit-content;
+  font-family: Arial, sans-serif;
 }
 
-.buttonGroup {
+.botoes {
   display: flex;
   gap: 10px;
+  margin-top: 15px;
 }
 
-.button {
+.btn {
   border: none;
-  padding: 10px 18px;
-  border-radius: 8px;
+  padding: 10px 16px;
   color: white;
-  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
   cursor: pointer;
-  transition: 0.2s ease;
 }
 
-.button:hover {
-  opacity: 0.85;
-}
-
+/* Cores iguais da imagem */
 .cadastrar {
-  background-color: #28a745;
+  background-color: #28a745; /* verde */
 }
 
 .editar {
-  background-color: #17a2b8;
+  background-color: #17a2b8; /* azul */
 }
 
 .listar {
-  background-color: #fd7e14;
+  background-color: #fd7e14; /* laranja */
 }
 
 .excluir {
-  background-color: #dc3545;
+  background-color: #dc3545; /* vermelho */
 }
 
 .cancelar {
-  background-color: #6c757d;
+  background-color: #6c757d; /* cinza */
+}
+
+.btn:hover {
+  opacity: 0.85;
 }
