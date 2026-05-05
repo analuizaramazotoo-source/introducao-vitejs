@@ -6,11 +6,13 @@ import Home from './pages/home'
 import Atividade01 from './pages/Atividades/atv-1';
 import Atividade02 from './pages/Atividades/atv-2';
 import Atividade03 from './pages/Atividades/atv-3';
+import Atividade04 from './pages/Atividades/atv-4';
 
 import Exemplo01 from './pages/exemplos/ex-01';
 import Exemplo02 from './pages/exemplos/ex-02';
 import Exemplo03 from './pages/exemplos/ex-03';
 import Exemplo04 from './pages/exemplos/ex-04';
+import Exemplo05 from './pages/exemplos/ex-05';
 
 
 function App() {
@@ -21,10 +23,12 @@ function App() {
       <Route path="/exemplo/2" element={<Exemplo02 />} />
       <Route path="/exemplo/3" element={<Exemplo03/>} />
       <Route path="/exemplo/4" element={<Exemplo04/>} />
+      <Route path="/exemplo/5" element={<Exemplo05/>} />
       
       <Route path="/atividade/1" element={<Atividade01/>} />
       <Route path="/atividade/2" element={<Atividade02/>} />
       <Route path="/atividade/3" element={<Atividade03/>} />
+      <Route path="/atividade/4" element={<Atividade04/>} />
     
      
     </Routes>

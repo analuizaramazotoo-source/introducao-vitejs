@@ -13,6 +13,7 @@
             <Link to="/exemplo/2">Exemplo 2 - Uso de module CSS</Link>        
             <Link to="/exemplo/3">Exemplo 3 - Contador</Link>        
             <Link to="/exemplo/4">Exemplo 4 - Componentes</Link> 
+            <Link to="/exemplo/5">Exemplo 5 - Componentes</Link> 
             
           </div>
           
@@ -21,6 +22,7 @@
             <Link to="/atividade/1">Atividade 1</Link>
             <Link to="/atividade/2">Atividade 2</Link>
             <Link to="/atividade/3">Atividade 3</Link>
+            <Link to="/atividade/4">Atividade 4</Link>
             
           </div>
       </div>
